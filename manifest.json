@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.82",
+  "packVersion": "1.0.83",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -1028,11 +1028,11 @@
       "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/pokeframes-1.1.2.jar"
     },
     {
-      "file": "pokegambling-1.0.9.jar",
-      "sha1": "542f68ed90293b5be05d43e99a6a9fafce37df39",
-      "sha512": "dba2fd8b8cf15a05f32c8f90d8e2b4e5b7d8ec0edae104f93f14e23b14154c84d2a04897d7d56eef1dd7e90a783f476d1f1471961107ae22604a284c251bb500",
-      "size": 2898102,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/pokegambling-1.0.9.jar"
+      "file": "pokegambling-1.0.10.jar",
+      "sha1": "9c3f24e70557fa03cf57f61468f50718ed52ab60",
+      "sha512": "f61c6e46959e07af04c720760852f0629238fac0055c0e1ba48cc4dd110b4c245225bcbfb31e2900ca406c7880feaaa8349ccb5a1df3f7528031e63bc2795927",
+      "size": 2899418,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/pokegambling-1.0.10.jar"
     },
     {
       "file": "polymer-bundled-0.9.19+1.21.1.jar",
@@ -1064,9 +1064,9 @@
     },
     {
       "file": "radiomod-1.0.0.jar",
-      "sha1": "29a0112d2b9d3884cd7ab5d51077c0b0c80cc5bd",
-      "sha512": "084a831cd4744ed036d32d62e121bf34da7cb45a5463f7f9c90de3d2d31cf718310a28192e52e385ea84994e18d89453147d8eedf48944e31c9016cf1c1ea9e6",
-      "size": 53882,
+      "sha1": "76556fd4489b9854747d82a38478249936f7b490",
+      "sha512": "f0a17bab29626c6df878bf057701df41fdf8c5c5b2d01dae0c833bf08aa830ebaa0952aaaea0ba0f1f9dd3be07bc6bf4d198c4e3955a86cc6b4afad9a67f38bc",
+      "size": 31761226,
       "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/radiomod-1.0.0.jar"
     },
     {
