@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.85",
+  "packVersion": "1.0.86",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -860,13 +860,6 @@
       "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar"
     },
     {
-      "file": "farsight-fabric-1.21-4.5.jar",
-      "sha1": "3d7ebb35ac03724ed2c73d399392228d1de40159",
-      "sha512": "3f0d22a181136b6a9cc0fe627d70391c26362bce6533564bdf9be5fd33c3a47274ec5cbdd576be2001f2da73d06324394d2b7a6132eace92afd3d194df2466a4",
-      "size": 371550,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/farsight-fabric-1.21-4.5.jar"
-    },
-    {
       "file": "fastpaintings-1.21-1.3.1-fabric.jar",
       "sha1": "cc94ed7feefa15b43ce58612b6826632ba92cbe3",
       "sha512": "43452955e1639bf6e682e4c5cecde81d2634faefd57141657d2152ba79e53a3f402b0369c2cb9f4807289b05418a3a518855517439afc8a8d02bd5fb04b7de25",
@@ -1091,13 +1084,6 @@
       "url": "https://cdn.modrinth.com/data/ptgA3PQG/versions/hz8618ME/securetrade-fabric-1.3.0-1.21.1.jar"
     },
     {
-      "file": "smoothchunk-fabric-1.21-4.1.jar",
-      "sha1": "b367bd9aa8709c09bb26662aeefd0d8bc871d3f5",
-      "sha512": "7baa8a11f588368df10e560ba9e1239f100232ec0dc2d97807d3028d805eb838291e8959a30a088df9d13b1ae2afb1e4862548f4861620dbcd8285e313223013",
-      "size": 13769,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/smoothchunk-fabric-1.21-4.1.jar"
-    },
-    {
       "file": "sodium-extra-fabric-0.9.4+mc1.21.1.jar",
       "sha1": "628487b330c9589d26cada5c4a51ac457af80a1f",
       "sha512": "824b06ddaa7ab697ff252ee47c6278725fc2ed6eeaaa027c32c0ee8bbb9ab416c23dfdd3c89a2ca7f4618cb106ef55694a6163cd09abc248219d14e9eca3d7d3",
@@ -1173,13 +1159,6 @@
       "sha512": "bad6dfbdfa4fa83c10155380e44e7c7a181c86144cbb377548a3df94e1fdadb88a27dbf18dca89bf8748a49a1c485a03b458e1f74a7881029763297106ed26b7",
       "size": 2234556,
       "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar"
-    },
-    {
-      "file": "xaeroworldmap-fabric-1.21.1-1.47.0.jar",
-      "sha1": "db7ad23fe512dbc13a8286844fd9277c08a7ef5a",
-      "sha512": "7bdf96a45ab729ad5b8c56b1de421ab8c94006a65e62f21e45a4733a38a7a1655b8be03ef3bdfcdc52401c66894b9f4f80fc28b41d47a787a9fa45094629f5c7",
-      "size": 1456162,
-      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar"
     },
     {
       "file": "yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
@@ -1282,6 +1261,18 @@
       "size": 170056
     },
     {
+      "id": "farsight",
+      "name": "Farsight Mod",
+      "description": "Mantiene cargados los chunks que ya viste para ver más lejos. Usa más memoria; apágalo si tu PC es floja.",
+      "default": true,
+      "requires": [],
+      "file": "farsight-fabric-1.21-4.5.jar",
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/farsight-fabric-1.21-4.5.jar",
+      "sha1": "3d7ebb35ac03724ed2c73d399392228d1de40159",
+      "sha512": "3f0d22a181136b6a9cc0fe627d70391c26362bce6533564bdf9be5fd33c3a47274ec5cbdd576be2001f2da73d06324394d2b7a6132eace92afd3d194df2466a4",
+      "size": 371550
+    },
+    {
       "id": "iris",
       "name": "Iris Shaders",
       "description": "Permite usar shaders (efectos de luz, sombras y agua realistas).",
@@ -1364,6 +1355,18 @@
       "sha1": "c4f4d09a4b9362bcc952f370ce8c8b44d662dc42",
       "sha512": "cccf8e69c2e3d9abcf73e9ed618edb39a3a41f89c8b35292c6cbccfec8c439bb1a9101ecf82b154fa8901ae2dbec6045468b56f12e14a7955a0b8af49157a451",
       "size": 268435
+    },
+    {
+      "id": "xaeroworldmap",
+      "name": "Xaero's World Map",
+      "description": "Mapa completo del mundo con la tecla M, con marcadores y waypoints.",
+      "default": true,
+      "requires": [],
+      "file": "xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+      "sha1": "db7ad23fe512dbc13a8286844fd9277c08a7ef5a",
+      "sha512": "7bdf96a45ab729ad5b8c56b1de421ab8c94006a65e62f21e45a4733a38a7a1655b8be03ef3bdfcdc52401c66894b9f4f80fc28b41d47a787a9fa45094629f5c7",
+      "size": 1456162
     }
   ],
   "files": [

@@ -128,11 +128,13 @@ async function main() {
     : [];
   const projectById = new Map(projects.map((p) => [p.id, p]));
   const provider = new Map();
+  // "optionalClient" en pack.json: mods que declaran ambos lados pero el jugador puede apagar.
+  const optionalClient = new Set(pack.optionalClient || []);
   for (const m of local) {
     m.info = modInfo(path.join(ROOT, 'mods', m.file));
     const p = projectById.get(m.projectId);
     const env = m.info?.environment || '*';
-    m.side = env === 'client' ? 'client'
+    m.side = optionalClient.has(m.info?.id) || env === 'client' ? 'client'
       : env === 'server' ? 'server'
       : p?.client_side === 'unsupported' ? 'server'
       : p?.server_side === 'unsupported' ? 'client'

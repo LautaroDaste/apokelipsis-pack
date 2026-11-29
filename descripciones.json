@@ -12,7 +12,8 @@
   "enhancedblockentities": "Cofres, camas y carteles más livianos y con mejor aspecto. Más FPS.",
   "entityculling": "No dibuja las entidades que no estás viendo. Más FPS.",
   "explosiveenhancement": "Explosiones con una animación más espectacular.",
-  "fallingleaves": "Las hojas de los árboles caen con un efecto de partículas.",
+  "farsight": "Mantiene cargados los chunks que ya viste para ver más lejos. Usa más memoria; apágalo si tu PC es floja.",
+  "fallingleaves":"Las hojas de los árboles caen con un efecto de partículas.",
   "fpsreducer": "Baja los FPS automáticamente cuando no estás tocando nada, para ahorrar recursos.",
   "gymbadges": "Agrega las medallas de gimnasio de Cobblemon (18 medallas y una Medalla Maestra).",
   "immediatelyfast": "Acelera el dibujado de la interfaz, textos y entidades. Más FPS.",
@@ -39,5 +40,6 @@
     "descripcion": "Oculta entidades de más cuando hay muchas juntas, para reducir el lag.",
     "activado": false
   },
-  "wakes": "Salpicaduras y estelas en el agua al nadar o navegar."
+  "xaeroworldmap": "Mapa completo del mundo con la tecla M, con marcadores y waypoints.",
+  "wakes":"Salpicaduras y estelas en el agua al nadar o navegar."
 }
