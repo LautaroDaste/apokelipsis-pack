@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.84",
+  "packVersion": "1.0.85",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -1064,9 +1064,9 @@
     },
     {
       "file": "radiomod-1.0.0.jar",
-      "sha1": "37fdcfdf3721fc8024486756ccc74ee41964a1da",
-      "sha512": "ff869827eac66c76022b5617754c8617c44b72f2e912fcc460516987443fbb2a795391f05cc56117ae8afbaa9682c078c5087cc3f2a938cd7317b08e8cd2b7dd",
-      "size": 31771316,
+      "sha1": "8d2e0fea2f90a17af2058f8bd1723ba93f0dff23",
+      "sha512": "f067318b6be71328276dac86df5a8c94309beb1b8d27629321633c11ada7a93d04c81e9c7530bfe7e91b281a39bfb5fadb9829b688dc41b6c521243bf260fc0c",
+      "size": 31779986,
       "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/radiomod-1.0.0.jar"
     },
     {
