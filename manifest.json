@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.90",
+  "packVersion": "1.0.91",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -87,11 +87,11 @@
   },
   "resetVersion": 4,
   "resets": {
-    "opcionales": 6,
-    "opciones": 5,
-    "controles": 6,
-    "configs": 5,
-    "packs": 7
+    "opcionales": 7,
+    "opciones": 6,
+    "controles": 7,
+    "configs": 6,
+    "packs": 8
   },
   "launcher": {
     "version": "1.4.17",

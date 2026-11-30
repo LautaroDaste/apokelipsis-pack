@@ -1,5 +1,5 @@
 {
-  "packVersion": "1.0.90",
+  "packVersion": "1.0.91",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -51,11 +51,11 @@
   "baseUrl": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main",
   "reinicioConfig": 4,
   "reinicios": {
-    "opcionales": 6,
-    "controles": 6,
-    "packs": 7,
-    "opciones": 5,
-    "configs": 5
+    "opcionales": 7,
+    "controles": 7,
+    "packs": 8,
+    "opciones": 6,
+    "configs": 6
   },
   "archivosQuitados": [
     {
