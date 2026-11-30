@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.87",
+  "packVersion": "1.0.88",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -2269,9 +2269,9 @@
   ],
   "initial": {
     "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/inicial.zip",
-    "sha1": "5da06ebb1fe6769bc7d4633f0075c8f64dc0725b",
-    "sha512": "25ed254d13d86953eaa3c0779ea829a7aa73ae188d60f5d08c10da485250ba3939dc55b24a132e3e42837136961d0532bdbdd92a641fbc70d5bcb68fab4d504f",
-    "size": 1250314
+    "sha1": "27e14a40dc406e834c8fbb84276852295d195524",
+    "sha512": "100f80eb59253391b02114d0b64ec0f89fb91f4356252b30ad96c63c817d70a465e6cb0d8c2c0304520b80c995122112f619bd69a21325aaff01fcbf0be27e45",
+    "size": 1206426
   },
   "serverOnly": []
 }
