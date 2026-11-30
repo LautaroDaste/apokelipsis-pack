@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.89",
+  "packVersion": "1.0.90",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -101,6 +101,7 @@
     "size": 113758762
   },
   "defaultOptions": {
+    "version": "3955",
     "ao": "true",
     "biomeBlendRadius": "1",
     "enableVsync": "false",
