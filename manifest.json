@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.93",
+  "packVersion": "1.0.94",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -630,11 +630,11 @@
       "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/apokelipsis-menu-1.2.5.jar"
     },
     {
-      "file": "apokelipsis-pantallas-1.0.1.jar",
-      "sha1": "aa8fc9f41fd1ca6aa395f8724afd4d8e6e406afb",
-      "sha512": "2bc9efd145ed723631bce2eeeeef0ea5f9dffb4e66ae152f454e9c09f2aa071817ff4b53384e9ec1282fd024a3d82e2730c29ffadba9f2a292f2dfd72acb7791",
-      "size": 185985,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/apokelipsis-pantallas-1.0.1.jar"
+      "file": "apokelipsis-pantallas-1.0.2.jar",
+      "sha1": "1599a901e520fb0663c13e086370cfc6c5f6e962",
+      "sha512": "3de78a8776994636c215bb13093ce204e42590d91afadc5f800d703b44a28573a7436b008b7665e9a163489491b6473ea9e96a8a933b28156d445a2a22d5441e",
+      "size": 185971,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/apokelipsis-pantallas-1.0.2.jar"
     },
     {
       "file": "apokelipsis-skins-1.1.0.jar",
