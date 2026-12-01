@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.94",
+  "packVersion": "1.0.95",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -1284,6 +1284,18 @@
       "sha1": "6776c0340845887477bfa463acc736ce7fcb6de5",
       "sha512": "a7fbb629793c52f0be8b049f787cb598879239b1ad8e1de62e103c8b9efff140e3232b93ef1f14e505d262897d8cf9505b1126396429ad4056bff969c8674e52",
       "size": 2791343
+    },
+    {
+      "id": "lambdynlights",
+      "name": "LambDynamicLights - Dynamic Lights",
+      "description": "Luces dinámicas: las antorchas y objetos luminosos iluminan al tenerlos en la mano. Puede bajar algo los FPS.",
+      "default": true,
+      "requires": [],
+      "file": "lambdynamiclights-4.8.11+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/ksaGCvSu/lambdynamiclights-4.8.11%2B1.21.1.jar",
+      "sha1": "7b5afc75a094b4e8a7118f9856eec959b10f2422",
+      "sha512": "0286076e8b2922dfbe90cd4544a0d16e6d07d7249c732a37479ea4281e9cf96c86dd2e1ce5261489bd5553ceba33044bc550a04b9eb582645eb97f15c9c6a64c",
+      "size": 2023375
     },
     {
       "id": "litematica",

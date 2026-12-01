@@ -9,6 +9,7 @@
   "cobbledex-rei-emi-jei": "Convierte JEI en una Pokédex completa: dónde aparece cada Pokémon, evoluciones y más.",
   "cullleaves": "Deja de dibujar las hojas ocultas dentro de los árboles. Más FPS.",
   "dynamic_fps": "Baja el consumo cuando el juego está en segundo plano o minimizado.",
+  "lambdynlights": "Luces dinámicas: las antorchas y objetos luminosos iluminan al tenerlos en la mano. Puede bajar algo los FPS.",
   "enhancedblockentities": "Cofres, camas y carteles más livianos y con mejor aspecto. Más FPS.",
   "entityculling": "No dibuja las entidades que no estás viendo. Más FPS.",
   "explosiveenhancement": "Explosiones con una animación más espectacular.",
