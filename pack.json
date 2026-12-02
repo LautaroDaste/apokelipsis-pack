@@ -1,10 +1,10 @@
 {
-  "packVersion": "1.0.95",
+  "packVersion": "1.0.96",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
     "name": "APOKÉLIPSIS SMP",
-    "address": "gs-04.baires.host:25662"
+    "address": "gs-03.baires.host:25662"
   },
   "clientMods": [
     "fabric-api",
