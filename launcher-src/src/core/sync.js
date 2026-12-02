@@ -102,11 +102,26 @@ async function cachedSha1(file, cache) {
   return sha1;
 }
 
+// Windows bloquea el jar si Minecraft (javaw) sigue abierto o el antivirus lo está leyendo.
+async function renameRetry(from, to) {
+  for (let i = 0; ; i++) {
+    try {
+      return await fsp.rename(from, to);
+    } catch (e) {
+      if (!['EBUSY', 'EPERM', 'EACCES'].includes(e.code)) throw e;
+      if (i >= 9) {
+        throw new Error(`No se pudo mover ${path.basename(from)} porque está en uso. Cerrá Minecraft (y cualquier javaw.exe en el Administrador de tareas) y tocá Reintentar.`);
+      }
+      await new Promise((r) => setTimeout(r, 500));
+    }
+  }
+}
+
 async function moveToRemoved(file) {
   await fsp.mkdir(removedDir, { recursive: true });
   const dest = path.join(removedDir, path.basename(file));
   await fsp.rm(dest, { force: true });
-  await fsp.rename(file, dest);
+  await renameRetry(file, dest);
 }
 
 // Deja la carpeta mods exactamente como dice el manifest:
@@ -135,7 +150,7 @@ async function installMods(manifest, choices, report) {
       if (wantedFiles.has(name)) continue;
       if (optionalFiles.has(name)) {
         await fsp.rm(full + '.disabled', { force: true });
-        await fsp.rename(full, full + '.disabled');
+        await renameRetry(full, full + '.disabled');
         result.disabled++;
       } else {
         await moveToRemoved(full);
@@ -157,7 +172,7 @@ async function installMods(manifest, choices, report) {
     const disabled = target + '.disabled';
     if (fs.existsSync(disabled) && (await cachedSha1(disabled, hashCache)) === mod.sha1) {
       await fsp.rm(target, { force: true });
-      await fsp.rename(disabled, target);
+      await renameRetry(disabled, target);
       continue;
     }
     missing.push(mod);

@@ -1,5 +1,5 @@
 {
-  "packVersion": "1.0.97",
+  "packVersion": "1.0.98",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -40,13 +40,13 @@
     "malilib"
   ],
   "launcher": {
-    "version": "1.4.17",
+    "version": "1.4.18",
     "file": "launcher/Instalar Apokelipsis.exe",
-    "url": "https://github.com/LautaroDaste/apokelipsis-pack/releases/download/v1.4.17/Instalar-Apokelipsis.exe",
-    "sha1": "ced7b87f411c82d715c730134263f6db93fcca47",
-    "sha256": "c00e0f52ec0c85e641b9cb7f251a9201e5bce4273ddcf32daf755628841b515f",
-    "sha512": "6a896bf6c6c4294bfcd40e2c55d5d5dc61cf64e376ffaed98e8494da2f18d48e139af5a94f245e0bffbae716511003a6f621b85d17d2cdd3ce5e9d84027af325",
-    "size": 113758762
+    "url": "https://github.com/LautaroDaste/apokelipsis-pack/releases/download/v1.4.18/Instalar-Apokelipsis.exe",
+    "sha1": "edeeb98579ba3c940aae50427aa634a5c9c0c866",
+    "sha256": "4ddee6f86198c04c375517dadee5f937653d152343a2268328b6c2946b517d5f",
+    "sha512": "f9475c8c62ef159c57862de7dae8f117e5197c94db47e9af93b2077785936f572657fa23c9c9e30ed57c7461fa60600312725d66a4eff1743b7346cc6a9160ca",
+    "size": 113759867
   },
   "baseUrl": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main",
   "reinicioConfig": 4,
