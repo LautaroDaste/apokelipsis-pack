@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self'; media-src 'self' data: blob:; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>APOKÉLIPSIS SMP</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="bg" class="bg"></canvas>
+
+  <!-- Barra superior: tuerca a la izquierda, mods opcionales a la derecha -->
+  <header class="top">
+    <button id="openSettings" class="icon-btn" title="Configuración" aria-label="Configuración">
+      <svg viewBox="0 0 24 24"><path d="M19.14 12.94a7.07 7.07 0 0 0 .05-.94 7.07 7.07 0 0 0-.05-.94l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.6-.22l-2.39.96a7 7 0 0 0-1.63-.94l-.36-2.54A.5.5 0 0 0 13.9 2h-3.8a.5.5 0 0 0-.49.42l-.36 2.54a7 7 0 0 0-1.63.94l-2.39-.96a.5.5 0 0 0-.6.22L2.71 8.48a.5.5 0 0 0 .12.64l2.03 1.58a7.07 7.07 0 0 0 0 1.88l-2.03 1.58a.5.5 0 0 0-.12.64l1.92 3.32a.5.5 0 0 0 .6.22l2.39-.96c.5.38 1.05.7 1.63.94l.36 2.54a.5.5 0 0 0 .49.42h3.8a.5.5 0 0 0 .49-.42l.36-2.54a7 7 0 0 0 1.63-.94l2.39.96a.5.5 0 0 0 .6-.22l1.92-3.32a.5.5 0 0 0-.12-.64zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/></svg>
+    </button>
+    <button id="openMods" class="pill-btn">Mods opcionales</button>
+  </header>
+
+  <!-- Vista principal -->
+  <main id="homeView" class="view home">
+    <h1 class="title">APOKÉLIPSIS <span>SMP</span></h1>
+
+    <button id="skinButton" class="shirt-btn" title="Cargar skin propia" aria-label="Cargar skin propia">
+      <svg viewBox="0 0 24 24"><path d="M16 3l5 3-2 5-2-1v11H7V10l-2 1-2-5 5-3c.6 1.4 2.2 2.4 4 2.4S15.4 4.4 16 3z"/></svg>
+    </button>
+
+    <div class="head-wrap">
+      <canvas id="head" width="8" height="8"></canvas>
+    </div>
+    <p id="skinNote" class="skin-note">Skin por defecto</p>
+
+    <input id="username" class="name-input" maxlength="16" placeholder="Tu nombre" spellcheck="false" autocomplete="off">
+    <p id="usernameHint" class="hint">&nbsp;</p>
+
+    <button id="play" class="play" disabled>JUGAR</button>
+  </main>
+
+  <!-- Vista de mods opcionales -->
+  <main id="modsView" class="view mods" hidden>
+    <div class="mods-head">
+      <button id="closeMods" class="back-btn">← Volver</button>
+      <h2>Mods opcionales</h2>
+    </div>
+    <p class="hint">Solo cambian tu juego. Puedes entrar al servidor con ellos encendidos o apagados.</p>
+    <div id="modList" class="mod-list"></div>
+  </main>
+
+  <!-- Configuración (tuerca) -->
+  <div id="settings" class="modal" hidden>
+    <div class="modal-card">
+      <h2>Configuración</h2>
+      <label class="ram-label">
+        <span>Memoria RAM</span>
+        <strong id="ramValue">4 GB</strong>
+      </label>
+      <input type="range" id="ram" min="2048" max="8192" step="512" value="4096">
+      <p class="hint" id="ramHint"></p>
+      <button id="openFolder" class="soft-btn">Abrir archivos locales</button>
+      <button id="clearSkin" class="soft-btn" hidden>Quitar skin propia</button>
+      <button id="closeSettings" class="solid-btn">Listo</button>
+    </div>
+  </div>
+
+  <div id="serverStatus" class="server-status">
+    <span class="dot"></span>
+    <span id="serverText">Comprobando servidor…</span>
+  </div>
+
+  <footer class="status">
+    <div id="statusText">Preparando…</div>
+    <div class="progress" id="progress"><div id="progressFill"></div></div>
+  </footer>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

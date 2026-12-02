@@ -1,0 +1,37 @@
+# Arma el launcher para Mac cada vez que cambia launcher-src/ y lo deja en la release "mac":
+# https://github.com/LautaroDaste/apokelipsis-pack/releases/download/mac/Apokelipsis-SMP-Mac.dmg
+name: Launcher Mac
+
+on:
+  push:
+    paths: ['launcher-src/**', '.github/workflows/launcher-mac.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mac:
+    runs-on: macos-latest
+    defaults:
+      run:
+        working-directory: launcher-src
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            launcher-src
+            .github
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: npx electron-builder --mac --publish never
+      - name: Subir a la release "mac"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          gh release view mac >/dev/null 2>&1 || gh release create mac --title "Launcher para Mac" --notes "Launcher de Apokélipsis SMP para Mac (Intel y Apple Silicon)."
+          gh release edit mac --title "Launcher para Mac $VERSION"
+          gh release upload mac dist/Apokelipsis-SMP-Mac.dmg --clobber

@@ -1,0 +1,74 @@
+{
+  "name": "apokelipsis-launcher",
+  "version": "1.4.17",
+  "description": "Launcher oficial del servidor Apokelipsis",
+  "main": "src/main.js",
+  "author": "Apokelipsis",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win && node scripts/copiar-al-repo.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.6.1",
+    "minecraft-launcher-core": "^3.18.2"
+  },
+  "devDependencies": {
+    "electron": "^45.2.1",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.apokelipsis.launcher",
+    "productName": "Apokélipsis SMP",
+    "files": [
+      "src/**/*",
+      "launcher-config.json",
+      "package.json"
+    ],
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png"
+    },
+    "mac": {
+      "target": [{ "target": "dmg", "arch": ["universal"] }],
+      "icon": "build/icon.png",
+      "category": "public.app-category.games",
+      "identity": "-",
+      "artifactName": "Apokelipsis-SMP-Mac.${ext}"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "runAfterFinish": true,
+      "shortcutName": "Apokélipsis SMP",
+      "artifactName": "Instalar Apokélipsis SMP.${ext}"
+    },
+    "compression": "maximum",
+    "electronFuses": {
+      "runAsNode": false,
+      "enableCookieEncryption": true,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "enableEmbeddedAsarIntegrityValidation": true,
+      "onlyLoadAppFromAsar": true
+    },
+    "electronLanguages": [
+      "es",
+      "es-419",
+      "en-US"
+    ]
+  },
+  "overrides": {
+    "minecraft-launcher-core": {
+      "adm-zip": "$adm-zip"
+    },
+    "tough-cookie": "^4.1.4"
+  }
+}
