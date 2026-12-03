@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.99",
+  "packVersion": "1.0.100",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -1260,18 +1260,6 @@
       "sha1": "5210b4cb359a95c53580b1399f98e51ab0967cc5",
       "sha512": "a2e89d23f25fc7387f68e1055325367fd8a01d4267ea5f2612edd83b09948bd74cdc670e1397dcbcb91f2b599d46ece4f51c076fd0c364920228df0862f6acab",
       "size": 170056
-    },
-    {
-      "id": "farsight",
-      "name": "Farsight Mod",
-      "description": "Mantiene cargados los chunks que ya viste para ver más lejos. Usa más memoria; apágalo si tu PC es floja.",
-      "default": true,
-      "requires": [],
-      "file": "farsight-fabric-1.21-4.5.jar",
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/farsight-fabric-1.21-4.5.jar",
-      "sha1": "3d7ebb35ac03724ed2c73d399392228d1de40159",
-      "sha512": "3f0d22a181136b6a9cc0fe627d70391c26362bce6533564bdf9be5fd33c3a47274ec5cbdd576be2001f2da73d06324394d2b7a6132eace92afd3d194df2466a4",
-      "size": 371550
     },
     {
       "id": "iris",
