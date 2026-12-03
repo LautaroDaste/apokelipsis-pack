@@ -234,7 +234,8 @@ async function removeFiles(manifest) {
     if (!f || typeof f.path !== 'string' || !/^[0-9a-f]{40}$/.test(f.sha1)) continue;
     const parts = f.path.split('/');
     if (parts.length < 2 || parts.some((p) => !isSafeFileName(p))) continue;
-    if (!['resourcepacks', 'shaderpacks'].includes(parts[0])) continue;
+    // mods: para jars que installMods no reconoce como nuestros (faltan en .hash-cache.json).
+    if (!['resourcepacks', 'shaderpacks', 'mods'].includes(parts[0])) continue;
     const target = path.join(gameDir, ...parts);
     if (!isInside(gameDir, target) || !fs.existsSync(target)) continue;
     try {

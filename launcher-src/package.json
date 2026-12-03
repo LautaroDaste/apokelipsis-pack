@@ -1,6 +1,6 @@
 {
   "name": "apokelipsis-launcher",
-  "version": "1.4.18",
+  "version": "1.4.19",
   "description": "Launcher oficial del servidor Apokelipsis",
   "main": "src/main.js",
   "author": "Apokelipsis",

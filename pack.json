@@ -1,5 +1,5 @@
 {
-  "packVersion": "1.0.100",
+  "packVersion": "1.0.101",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -11,7 +11,6 @@
     "customskinloader"
   ],
   "optionalClient": [
-    "farsight",
     "xaeroworldmap"
   ],
   "requiredClient": [
@@ -40,13 +39,13 @@
     "malilib"
   ],
   "launcher": {
-    "version": "1.4.18",
+    "version": "1.4.19",
     "file": "launcher/Instalar Apokelipsis.exe",
-    "url": "https://github.com/LautaroDaste/apokelipsis-pack/releases/download/v1.4.18/Instalar-Apokelipsis.exe",
-    "sha1": "edeeb98579ba3c940aae50427aa634a5c9c0c866",
-    "sha256": "4ddee6f86198c04c375517dadee5f937653d152343a2268328b6c2946b517d5f",
-    "sha512": "f9475c8c62ef159c57862de7dae8f117e5197c94db47e9af93b2077785936f572657fa23c9c9e30ed57c7461fa60600312725d66a4eff1743b7346cc6a9160ca",
-    "size": 113759867
+    "url": "https://github.com/LautaroDaste/apokelipsis-pack/releases/download/v1.4.19/Instalar-Apokelipsis.exe",
+    "sha1": "f6b3d14eb65a857015479c8600309a46b3c0959f",
+    "sha256": "216e4eece27b9504d879471fb2839c433c800e0f21ff7d1b56502bf168b78cce",
+    "sha512": "1cb1cf83265a1b6c683fef67576de68e5b14e8d6d0871660aa83f45f8ecfdf9b7a9718da8caf8f35412147c773528b744f3685f58de45f1c1047d63aa1dca1db",
+    "size": 113759965
   },
   "baseUrl": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main",
   "reinicioConfig": 4,
@@ -58,6 +57,10 @@
     "configs": 6
   },
   "archivosQuitados": [
+    {
+      "path": "mods/farsight-fabric-1.21-4.5.jar",
+      "sha1": "3d7ebb35ac03724ed2c73d399392228d1de40159"
+    },
     {
       "path": "shaderpacks/Visual-Vibrance-v0.3.5a.zip",
       "sha1": "e60e5c1ea1243bf93798ddd34b4a70202781cab8"
