@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.101",
+  "packVersion": "1.0.102",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -693,13 +693,6 @@
       "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/batalla-final-end-1.0.2.jar"
     },
     {
-      "file": "chat_heads-0.15.7-fabric-1.21.jar",
-      "sha1": "5f37d428e0cc5ff08ed73a21ee11af0dde4105c2",
-      "sha512": "2d34ad4031fcf9f8cef8e88d3a69ed2c2d8e0ad32c5571f551e82f045a17c20ed896771c9cd731c8183a4a9134141172a4db733684adfb35e789237d30fec0a9",
-      "size": 86944,
-      "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/5t3tM2L3/chat_heads-0.15.7-fabric-1.21.jar"
-    },
-    {
       "file": "cloth-config-15.0.140-fabric.jar",
       "sha1": "5d82342a2df53fd6df712bfdd583a811572918a4",
       "sha512": "1b3f5db4fc1d481704053db9837d530919374bf7518d7cede607360f0348c04fc6347a3a72ccfef355559e1f4aef0b650cd58e5ee79c73b12ff0fc2746797a00",
@@ -1212,6 +1205,18 @@
       "sha1": "7ae636b7422d0a68c40ba46afbdffc9e4a38162a",
       "sha512": "d8aa537ec4122a48286820530a4547644a75fc8ab8f49f45633f22c532427d05b71535b3373e86ca36b4683a54afe29d29b24003df7afc8028e364d5041c6611",
       "size": 278669
+    },
+    {
+      "id": "chat_heads",
+      "name": "Chat Heads",
+      "description": "Muestra la cabeza de cada jugador al lado de sus mensajes en el chat.",
+      "default": true,
+      "requires": [],
+      "file": "chat_heads-0.15.7-fabric-1.21.jar",
+      "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/5t3tM2L3/chat_heads-0.15.7-fabric-1.21.jar",
+      "sha1": "5f37d428e0cc5ff08ed73a21ee11af0dde4105c2",
+      "sha512": "2d34ad4031fcf9f8cef8e88d3a69ed2c2d8e0ad32c5571f551e82f045a17c20ed896771c9cd731c8183a4a9134141172a4db733684adfb35e789237d30fec0a9",
+      "size": 86944
     },
     {
       "id": "catchrate-display",

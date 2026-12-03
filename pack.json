@@ -1,5 +1,5 @@
 {
-  "packVersion": "1.0.101",
+  "packVersion": "1.0.102",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -28,7 +28,6 @@
     "immediatelyfast",
     "betterpingdisplay",
     "customskinloader-bootstrap",
-    "chat_heads",
     "controlling",
     "searchables",
     "cobbledex-rei-emi-jei",
