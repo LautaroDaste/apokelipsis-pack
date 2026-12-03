@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.98",
+  "packVersion": "1.0.99",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -1043,11 +1043,11 @@
       "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/Ng5Y6KVo/polymorph-fabric-1.1.0%2B1.21.1.jar"
     },
     {
-      "file": "proteccion-zonas-1.0.6.jar",
-      "sha1": "9233c5f67c2cc2e1545ee55ed22ee95e09b0b940",
-      "sha512": "7114ed247c3b858def57044fb139c7030e39138905030222218326d7a86221451b75e9f50e782204f521bbdee2f33f1e97005a1d0ce26437cbb74f145b4da60e",
-      "size": 305798,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/proteccion-zonas-1.0.6.jar"
+      "file": "proteccion-zonas-1.0.7.jar",
+      "sha1": "e8a9913362bcdc522cc74a00de5029c926b10a4b",
+      "sha512": "92880ce3ffdf937da6d21e0804ddaa7596bf1447d117d66f4127cf2c4cc6e21548dc3b84829994edef4bc45a016447f6210fc36b2bfc6793e9b78115d3073a60",
+      "size": 306674,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/proteccion-zonas-1.0.7.jar"
     },
     {
       "file": "puzzleslib-v21.1.64-mc1.21.1+fabric.jar",
