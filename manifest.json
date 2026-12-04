@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.102",
+  "packVersion": "1.0.103",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -490,11 +490,11 @@
       "url": "https://cdn.modrinth.com/data/9hx3AbJM/versions/LLLfoeWJ/EasyMagic-v21.1.4-1.21.1-Fabric.jar"
     },
     {
-      "file": "EntrenadoresPokemon-1.2.2.jar",
-      "sha1": "415ae119e0297c3f01d7495d4ffee8dd1d7fb1be",
-      "sha512": "3655abee8a6d894303a906669c37c35eb910426bc212a355ff8687c67a36e44036beddf98f1d720d018ba61763a88944372b5c0bf29e1053f2e6308f35381df9",
-      "size": 717330,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/EntrenadoresPokemon-1.2.2.jar"
+      "file": "EntrenadoresPokemon-1.2.3.jar",
+      "sha1": "cd462343fc1b470a07d7e057639519c1bdc07de6",
+      "sha512": "1382bb07bba6c906d9c108577a488576bfd10194d4a5f38899cdb8593c1993e9ed54852d6a980458cfaa31ac097dd2a39c0e2163a53da72a9ecf076ebab3621c",
+      "size": 719767,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/EntrenadoresPokemon-1.2.3.jar"
     },
     {
       "file": "ExplorersCompass-1.21.1-2.6.0-fabric.jar",
@@ -602,11 +602,11 @@
       "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/Sj6w7O0I/OctoLib-FABRIC-0.6.2%2B1.21.jar"
     },
     {
-      "file": "PokeMisiones-1.5.21.jar",
-      "sha1": "01e4d2197a6288e7b29e3261a61baa7f8d18375f",
-      "sha512": "94d48b911f1da571cfab0801c25d505c471cf598ceae4a6e702053dc68cd2f8dcc259828766d14590fef4e1a9a71dfa5ac216ce6ea86059bf9c578d480b40fc0",
-      "size": 1283794,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/PokeMisiones-1.5.21.jar"
+      "file": "PokeMisiones-1.5.22.jar",
+      "sha1": "bbe006c2fab9c833b1818cb7463316b3a9522591",
+      "sha512": "de8486a1b11ce6f2500254d3888ecb83bc3c85fcfe588d03612fb7ebc9f630dfdc525c2a93188f06b2563b4480f069e5ea36abd45893f11292d2ecafb57371e9",
+      "size": 1276892,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/PokeMisiones-1.5.22.jar"
     },
     {
       "file": "Searchables-fabric-1.21.1-1.0.2.jar",
@@ -616,11 +616,11 @@
       "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/tRdr8Bg3/Searchables-fabric-1.21.1-1.0.2.jar"
     },
     {
-      "file": "apokelipsis-ajustes-1.1.0.jar",
-      "sha1": "add173a6a5bc92874fcd001d199fd7478691095e",
-      "sha512": "a14e763bad54341189903e143b14480b0b9157c303ee14f05a8a00faccbc9ba9455120b07b6fc405693f6e34a41afeacf0fbf657089cb534b1f6da2b355365b4",
-      "size": 6947,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/apokelipsis-ajustes-1.1.0.jar"
+      "file": "apokelipsis-ajustes-1.2.1.jar",
+      "sha1": "1430848292847e9b7466569c7283d2c0fd0f8443",
+      "sha512": "acbf05d544fb9e22f24c8c8159f7cac9405c6e89f95c47f4e926a570c8372d003d3b0498abb40b2c0449bce1d88814e1d12aafffb05aaac607d36d85fee27435",
+      "size": 6414,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/apokelipsis-ajustes-1.2.1.jar"
     },
     {
       "file": "apokelipsis-menu-1.2.5.jar",
