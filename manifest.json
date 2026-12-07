@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.107",
+  "packVersion": "1.0.108",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -1015,11 +1015,11 @@
       "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/pokeframes-1.1.2.jar"
     },
     {
-      "file": "pokegambling-1.0.11.jar",
-      "sha1": "53898512c5129495c77b750ec929813b28ffefa5",
-      "sha512": "7cd22ccacfb64cd5d6fd0b279db112ecec91c8ac29f6be5fb19188c5ea9442555236b6019d260968cdd8ebd16e0fa3ab6390d38881537dbc8261734093622ac4",
-      "size": 2899482,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/pokegambling-1.0.11.jar"
+      "file": "pokegambling-1.0.12.jar",
+      "sha1": "0158289d43df43a39d863d33ab08b66fa79cd32c",
+      "sha512": "d2fed5644a1cd518a9b0bbd4d93781aa3290b58095229c2256db179e9c5f2dc805d4d6ef4ce20b23fb57e315915dc25559d35ec673950518ceaa4289007d9522",
+      "size": 2893079,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/pokegambling-1.0.12.jar"
     },
     {
       "file": "polymer-bundled-0.9.19+1.21.1.jar",
