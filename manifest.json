@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.106",
+  "packVersion": "1.0.107",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -616,11 +616,11 @@
       "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/tRdr8Bg3/Searchables-fabric-1.21.1-1.0.2.jar"
     },
     {
-      "file": "apokelipsis-ajustes-1.2.1.jar",
-      "sha1": "1430848292847e9b7466569c7283d2c0fd0f8443",
-      "sha512": "acbf05d544fb9e22f24c8c8159f7cac9405c6e89f95c47f4e926a570c8372d003d3b0498abb40b2c0449bce1d88814e1d12aafffb05aaac607d36d85fee27435",
-      "size": 6414,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/apokelipsis-ajustes-1.2.1.jar"
+      "file": "apokelipsis-ajustes-1.2.2.jar",
+      "sha1": "37af8d9183ff17b4febbc73b7b7e0d77f9b2a1cc",
+      "sha512": "29bce94e38ff4c9e6a5b799d04fa0692d2476f5ad06b1ce8a5a799fc48a0dd9bdbcb9c9842ded623f482377792c26d697f18013198c53c59cc704032886c5b0d",
+      "size": 7175,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/apokelipsis-ajustes-1.2.2.jar"
     },
     {
       "file": "apokelipsis-menu-1.2.5.jar",
