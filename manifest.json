@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.109",
+  "packVersion": "1.0.110",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -754,13 +754,6 @@
       "sha512": "617711d65c0ac1ddb8069ed46051c7da5fd7f4a19adbefc1c6d417621d32a4a4929dd60bd76f204045537a151d29f5e518aa7d18d604012ef1f9b62de707530d",
       "size": 914494,
       "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/LUPOTXbk/comforts-fabric-9.0.5%2B1.21.1.jar"
-    },
-    {
-      "file": "configured-fabric-1.21.1-2.6.3.jar",
-      "sha1": "7d1f43eb143c528e2431d8dcaf2e3007837ddf08",
-      "sha512": "1009175dd4c1bfc4425194e76535abe93c84ed6058fb8b7e7e7831392c2ef567c79d0bebccda98b1f522856c93067865c4637ef7c45e68cdd62556fa3e248afd",
-      "size": 400642,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/configured-fabric-1.21.1-2.6.3.jar"
     },
     {
       "file": "connectedglass-1.1.14-fabric-mc1.21.jar",
@@ -2275,6 +2268,10 @@
     {
       "path": "resourcepacks/Wood Cosmetic Rillaboom.zip",
       "sha1": "96e8d9949fa22469e8f236e9094998b99eb4fd41"
+    },
+    {
+      "path": "mods/configured-fabric-1.21.1-2.6.3.jar",
+      "sha1": "7d1f43eb143c528e2431d8dcaf2e3007837ddf08"
     }
   ],
   "initial": {

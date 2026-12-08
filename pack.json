@@ -1,5 +1,5 @@
 {
-  "packVersion": "1.0.109",
+  "packVersion": "1.0.110",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -71,6 +71,10 @@
     {
       "path": "resourcepacks/Wood Cosmetic Rillaboom.zip",
       "sha1": "96e8d9949fa22469e8f236e9094998b99eb4fd41"
+    },
+    {
+      "path": "mods/configured-fabric-1.21.1-2.6.3.jar",
+      "sha1": "7d1f43eb143c528e2431d8dcaf2e3007837ddf08"
     }
   ]
 }
