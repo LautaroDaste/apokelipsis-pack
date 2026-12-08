@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.110",
+  "packVersion": "1.0.111",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -943,6 +943,13 @@
       "sha512": "bb084c3e290806ec373deee528d68e6fcbf0ed7e226f6a664386ef03bfa47bf3ae4da27e2dd98a1402816174415cb08e2cbc77e20e6c43d0f7bd74d8cca09b60",
       "size": 395153,
       "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/kgMiIa84/mezz_config-1.21.1-fabric-0.7.1.jar"
+    },
+    {
+      "file": "mezz_config_gui-1.21.1-fabric-mc1.21.1-0.7.1.jar",
+      "sha1": "6f4b9d38bc030821bcb1bdc05a75ac04a35e12a1",
+      "sha512": "4ad6ef6c712424989a6e409b82d47056966785ab82d90b1faf1589627308b60f9e0e08bc3912ca0582a65091f095f35199177f5b2c1e9a6c046a25bc366d7d79",
+      "size": 805227,
+      "url": "https://cdn.modrinth.com/data/BOHUKqOz/versions/2KSun115/mezz_config_gui-1.21.1-fabric-mc1.21.1-0.7.1.jar"
     },
     {
       "file": "midnightlib-fabric-1.9.3+1.21.1.jar",
