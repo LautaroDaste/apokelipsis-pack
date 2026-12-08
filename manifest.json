@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.108",
+  "packVersion": "1.0.109",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -602,11 +602,11 @@
       "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/Sj6w7O0I/OctoLib-FABRIC-0.6.2%2B1.21.jar"
     },
     {
-      "file": "PokeMisiones-1.5.23.jar",
-      "sha1": "d1570c745e2e88b9ca64b88d1a2f8f62988510ae",
-      "sha512": "673eefc15e7be56ec5880acc7554ad4e43f78cb3da977ff43147cbe202cdcd2c3f934d85e256683301493e48c23e1a2d51f1fdf5f38e76fcb8020e28565d0ba6",
-      "size": 1279319,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/PokeMisiones-1.5.23.jar"
+      "file": "PokeMisiones-1.5.24.jar",
+      "sha1": "29b4f8fa395c7125acd0b22aca2be1458742e64a",
+      "sha512": "907811ef56aa47e4ec7f535f5473984d1baeab3b177280c75efe2d07c9fe14565b290e72033f3555aafed03fe271f0fca7cf22a1e51a6e8012c847e493b6433b",
+      "size": 1280400,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/PokeMisiones-1.5.24.jar"
     },
     {
       "file": "Searchables-fabric-1.21.1-1.0.2.jar",
@@ -1015,11 +1015,11 @@
       "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/pokeframes-1.1.2.jar"
     },
     {
-      "file": "pokegambling-1.0.12.jar",
-      "sha1": "0158289d43df43a39d863d33ab08b66fa79cd32c",
-      "sha512": "d2fed5644a1cd518a9b0bbd4d93781aa3290b58095229c2256db179e9c5f2dc805d4d6ef4ce20b23fb57e315915dc25559d35ec673950518ceaa4289007d9522",
-      "size": 2893079,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/pokegambling-1.0.12.jar"
+      "file": "pokegambling-1.0.13.jar",
+      "sha1": "847067e1374f8badefae1534884ff575618f41d4",
+      "sha512": "c6d955e6114f07caf580ca0909acbb4432697bccdef69bb8894b074f53b26bec33eb9390fa921b154be9f3b83ab17b91a51b7d7a5c2c532ecf7edd328266a7c4",
+      "size": 2905258,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/pokegambling-1.0.13.jar"
     },
     {
       "file": "polymer-bundled-0.9.19+1.21.1.jar",
@@ -1036,11 +1036,11 @@
       "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/Ng5Y6KVo/polymorph-fabric-1.1.0%2B1.21.1.jar"
     },
     {
-      "file": "proteccion-zonas-1.0.9.jar",
-      "sha1": "93fb3237959453fec7dbb6be2da12a3b8bd9037e",
-      "sha512": "43c0625d2d0d980f5108f7dea8e22652cb2891bfce50f2f69e02287ba5fdd3881b897e851bad835fec2c17bb9d122b55d0461635bd93bb7460c65976ce27c840",
-      "size": 302606,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/proteccion-zonas-1.0.9.jar"
+      "file": "proteccion-zonas-1.0.10.jar",
+      "sha1": "ab0e60bf347d66cc1fc1e299cb4a9e66b9719d5f",
+      "sha512": "3a50571caef055d3df02b2dbcd7ab3f4e970150f266309872b7a3854f02a08a01a3ee8213518697f55e36d011c9b1a318fbc642ffc6387802976e955dbac7a0f",
+      "size": 306407,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/proteccion-zonas-1.0.10.jar"
     },
     {
       "file": "puzzleslib-v21.1.64-mc1.21.1+fabric.jar",
