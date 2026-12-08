@@ -1320,11 +1320,11 @@
       "description": "Animaciones del personaje en tercera persona, cámara sobre el hombro, expresiones y gestos.",
       "default": true,
       "requires": [],
-      "file": "punchy-moves-1.0.9-fabric-1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/mzgtK8pY/versions/aKvgyts5/punchy-moves-1.0.9-fabric-1.21.1.jar",
-      "sha1": "597ce670e17478cc6663c34d4fac125a45c03e17",
-      "sha512": "35275b6117ac21a6f9c6ede5970bd64cafae835bd94ff2a4b92f2e7dc071b97bcb3fbc71c4b9de44275a3a57a32c7b76b28f3350b08d2fa0734825f6f6a02f6b",
-      "size": 1891072
+      "file": "punchy-moves-1.1-fabric-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/mzgtK8pY/versions/bG4ByUN1/punchy-moves-1.1-fabric-1.21.1.jar",
+      "sha1": "ef0beb99eb84ccffb5702b794a926dd6ff7aded8",
+      "sha512": "03e4f977ba5c978ae5294e55723e58061114be4a21bdfc304c1260ca66134c80090f0546b9c766bbd18c9b213034331a9d61461d45d2d1d04a6a74a734da09a5",
+      "size": 1906498
     },
     {
       "id": "tidal",
