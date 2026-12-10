@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.112",
+  "packVersion": "1.0.113",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -490,11 +490,11 @@
       "url": "https://cdn.modrinth.com/data/9hx3AbJM/versions/LLLfoeWJ/EasyMagic-v21.1.4-1.21.1-Fabric.jar"
     },
     {
-      "file": "EntrenadoresPokemon-1.2.3.jar",
-      "sha1": "cd462343fc1b470a07d7e057639519c1bdc07de6",
-      "sha512": "1382bb07bba6c906d9c108577a488576bfd10194d4a5f38899cdb8593c1993e9ed54852d6a980458cfaa31ac097dd2a39c0e2163a53da72a9ecf076ebab3621c",
-      "size": 719767,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/EntrenadoresPokemon-1.2.3.jar"
+      "file": "EntrenadoresPokemon-1.2.4.jar",
+      "sha1": "18fbca49541423619da186a3aced88400e68e1aa",
+      "sha512": "1bd3b1f0e993cb4fdac4882ede5f793ba41aabc422e83e2635116d48e49ebda380d780ba3996ce73d9495c647d6bb3fbdcbffea86313cbecdf303b24a7a0d297",
+      "size": 719614,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/EntrenadoresPokemon-1.2.4.jar"
     },
     {
       "file": "ExplorersCompass-1.21.1-2.6.0-fabric.jar",
@@ -1036,11 +1036,11 @@
       "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/Ng5Y6KVo/polymorph-fabric-1.1.0%2B1.21.1.jar"
     },
     {
-      "file": "proteccion-zonas-1.0.10.jar",
-      "sha1": "ab0e60bf347d66cc1fc1e299cb4a9e66b9719d5f",
-      "sha512": "3a50571caef055d3df02b2dbcd7ab3f4e970150f266309872b7a3854f02a08a01a3ee8213518697f55e36d011c9b1a318fbc642ffc6387802976e955dbac7a0f",
-      "size": 306407,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/proteccion-zonas-1.0.10.jar"
+      "file": "proteccion-zonas-1.0.11.jar",
+      "sha1": "64e7172e1fa0c858d1d272177371c4b7dbcf2db9",
+      "sha512": "5e581218618c47749f136e6a645bb211cdad0eced2cb60db9308d41bd67b211edbe859b8c71b173cb0d3c5feec1f01aec235a6a3235d15d3f37c8dfedeffdcac",
+      "size": 309433,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/proteccion-zonas-1.0.11.jar"
     },
     {
       "file": "puzzleslib-v21.1.64-mc1.21.1+fabric.jar",
