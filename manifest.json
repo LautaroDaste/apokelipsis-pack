@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.114",
+  "packVersion": "1.0.115",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -602,11 +602,11 @@
       "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/Sj6w7O0I/OctoLib-FABRIC-0.6.2%2B1.21.jar"
     },
     {
-      "file": "PokeMisiones-1.5.29.jar",
-      "sha1": "f9ad3beca339bcbaf7fd8431f7ace0dcddb632a2",
-      "sha512": "f3416a0710e1f7b2b93ba74528ddcab9aedb6553bf11bd5887d0eade689abc6f443bda7504da6625cba111de04ae18f5412122be7e2666b67e842a1053ce2d9c",
-      "size": 1284843,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/PokeMisiones-1.5.29.jar"
+      "file": "PokeMisiones-1.5.30.jar",
+      "sha1": "2f5079238568f4556985d82a6dee3dd1e5a28a87",
+      "sha512": "dd5611c0904f7e94e77daf46ba6a761da83c29fcde7be2f6c6ae6f85ed202d899308cd588eba7ed38c7e43a9a03c2db321620d7f47db372901cda8646a229a4a",
+      "size": 1284879,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/PokeMisiones-1.5.30.jar"
     },
     {
       "file": "Searchables-fabric-1.21.1-1.0.2.jar",
@@ -1036,11 +1036,11 @@
       "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/Ng5Y6KVo/polymorph-fabric-1.1.0%2B1.21.1.jar"
     },
     {
-      "file": "proteccion-zonas-1.0.11.jar",
-      "sha1": "64e7172e1fa0c858d1d272177371c4b7dbcf2db9",
-      "sha512": "5e581218618c47749f136e6a645bb211cdad0eced2cb60db9308d41bd67b211edbe859b8c71b173cb0d3c5feec1f01aec235a6a3235d15d3f37c8dfedeffdcac",
-      "size": 309433,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/proteccion-zonas-1.0.11.jar"
+      "file": "proteccion-zonas-1.0.12.jar",
+      "sha1": "d07a5f595744ad35a7ba29a9acdfa52f277be1af",
+      "sha512": "5f6fe496c4128c35a4fb614fe1d71c0aec110a20f8551bbb890f53fb9bba8a58b5440ffe81c7c168308ce2927dddb93dec53609bb7934607070c33a429afa0ea",
+      "size": 319861,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/proteccion-zonas-1.0.12.jar"
     },
     {
       "file": "puzzleslib-v21.1.64-mc1.21.1+fabric.jar",
