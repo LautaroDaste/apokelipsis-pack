@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.115",
+  "packVersion": "1.0.116",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -490,11 +490,11 @@
       "url": "https://cdn.modrinth.com/data/9hx3AbJM/versions/LLLfoeWJ/EasyMagic-v21.1.4-1.21.1-Fabric.jar"
     },
     {
-      "file": "EntrenadoresPokemon-1.2.4.jar",
-      "sha1": "18fbca49541423619da186a3aced88400e68e1aa",
-      "sha512": "1bd3b1f0e993cb4fdac4882ede5f793ba41aabc422e83e2635116d48e49ebda380d780ba3996ce73d9495c647d6bb3fbdcbffea86313cbecdf303b24a7a0d297",
-      "size": 719614,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/EntrenadoresPokemon-1.2.4.jar"
+      "file": "EntrenadoresPokemon-1.2.5.jar",
+      "sha1": "0e9b1ed37558e5ca373b65a9390348573bdef1f9",
+      "sha512": "33f6eed9ff262971e0fde7374f4d700aaf2c6861b63a79258eada655229d013aac3e04ea98bde97433945269eb6e9eb3a0eeff6a898910fbe7eeeed24573e71b",
+      "size": 731967,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/EntrenadoresPokemon-1.2.5.jar"
     },
     {
       "file": "ExplorersCompass-1.21.1-2.6.0-fabric.jar",
@@ -616,11 +616,11 @@
       "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/tRdr8Bg3/Searchables-fabric-1.21.1-1.0.2.jar"
     },
     {
-      "file": "apokelipsis-ajustes-1.2.4.jar",
-      "sha1": "89a4dd0a0e0d8b153cfea3cfc8922911bf0a6df2",
-      "sha512": "3d8950834b8ebacc9a5eee9dfc3a505d95483a3a075b326381de7bdf0da01d8269b5b52c5de1a2270ea49dc7ec5104a9428c0d2c5cdd18fa7e4ef3eacc9c1dcd",
-      "size": 7730,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/apokelipsis-ajustes-1.2.4.jar"
+      "file": "apokelipsis-ajustes-1.2.5.jar",
+      "sha1": "f6c0a0dbef8d40f1a934b5821038e572713203de",
+      "sha512": "f643bb2664f0b378e92021b1ab7f07cf1295e97b2cb77cb70260f3b599f91c9dd04516977125704b71432831255a4dc433f44c904a85ab1b1b19d104823917d9",
+      "size": 27607,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/apokelipsis-ajustes-1.2.5.jar"
     },
     {
       "file": "apokelipsis-menu-1.2.5.jar",
