@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.117",
+  "packVersion": "1.0.118",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -602,11 +602,11 @@
       "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/Sj6w7O0I/OctoLib-FABRIC-0.6.2%2B1.21.jar"
     },
     {
-      "file": "PokeMisiones-1.5.31.jar",
-      "sha1": "73ecb35995841ebf3916bf9a89e90f9ed046e73f",
-      "sha512": "bb83a2cbda93cc1c2bf745177e30cc80a28f3302a7926b37283e0374395e95f2fe0dbedbcfe97bd2f77ee3088a790d188a6fd12e8b6bd41ce6031f695010be6f",
-      "size": 1310191,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/PokeMisiones-1.5.31.jar"
+      "file": "PokeMisiones-1.5.32.jar",
+      "sha1": "50b29e8c6cc268c2f20ad0fd9c0d740d4e7606fe",
+      "sha512": "693664529ece8c0f767fcd25aea98199ba65f2e42d381fb786b6e0c2837f1304811a2edef2572a375a29ce16ec3c2239d0b0cac3313949fed44c97e384fb2e50",
+      "size": 1314227,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/PokeMisiones-1.5.32.jar"
     },
     {
       "file": "Searchables-fabric-1.21.1-1.0.2.jar",
