@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.123",
+  "packVersion": "1.0.124",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -602,11 +602,11 @@
       "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/Sj6w7O0I/OctoLib-FABRIC-0.6.2%2B1.21.jar"
     },
     {
-      "file": "PokeMisiones-1.5.35.jar",
-      "sha1": "c2cdda16c3b094a715c4295d514f50e0d67d0eb3",
-      "sha512": "6ed55af3a7965e7fa69fb8604fccc4688417c7979b300793bc341b122f419088e7ab728903a844d11ac2495b5c2d41bb5829e6c444d96a8b933bb56dbf8b2feb",
-      "size": 1407607,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/PokeMisiones-1.5.35.jar"
+      "file": "PokeMisiones-1.5.36.jar",
+      "sha1": "4ea8d215aad46189faf58c19e8f7fc13762c699a",
+      "sha512": "3ca825c76b711b0f123862e2b6ab50b0086c5d5199272b796c14c5ae225d6cecb5046d95734aa2a6c7b4cea96c5d472e8f3107569db6446c0d28558c356f6c0b",
+      "size": 1408840,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/PokeMisiones-1.5.36.jar"
     },
     {
       "file": "Searchables-fabric-1.21.1-1.0.2.jar",
@@ -616,11 +616,11 @@
       "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/tRdr8Bg3/Searchables-fabric-1.21.1-1.0.2.jar"
     },
     {
-      "file": "apokelipsis-ajustes-1.2.5.jar",
-      "sha1": "f6c0a0dbef8d40f1a934b5821038e572713203de",
-      "sha512": "f643bb2664f0b378e92021b1ab7f07cf1295e97b2cb77cb70260f3b599f91c9dd04516977125704b71432831255a4dc433f44c904a85ab1b1b19d104823917d9",
-      "size": 27607,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/apokelipsis-ajustes-1.2.5.jar"
+      "file": "apokelipsis-ajustes-1.2.6.jar",
+      "sha1": "5c0b99fe9a459af73658c1abfb40b653e70eb3ce",
+      "sha512": "04704c0d642ea1ce7dc3a0608d80edc47fbb3b34d27ffabb07fa330c54714efb7f46a90facddeeccd57ed03226c3671ddee109ed5088edc9bde98c25f4b4d35d",
+      "size": 35949,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/apokelipsis-ajustes-1.2.6.jar"
     },
     {
       "file": "apokelipsis-menu-1.2.5.jar",
