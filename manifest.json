@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.124",
+  "packVersion": "1.0.125",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -490,11 +490,11 @@
       "url": "https://cdn.modrinth.com/data/9hx3AbJM/versions/LLLfoeWJ/EasyMagic-v21.1.4-1.21.1-Fabric.jar"
     },
     {
-      "file": "EntrenadoresPokemon-1.2.5.jar",
-      "sha1": "0e9b1ed37558e5ca373b65a9390348573bdef1f9",
-      "sha512": "33f6eed9ff262971e0fde7374f4d700aaf2c6861b63a79258eada655229d013aac3e04ea98bde97433945269eb6e9eb3a0eeff6a898910fbe7eeeed24573e71b",
-      "size": 731967,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/EntrenadoresPokemon-1.2.5.jar"
+      "file": "EntrenadoresPokemon-1.2.6.jar",
+      "sha1": "5c0fafd66ccc5a345efd4cf7a8bd6b3c86de44b1",
+      "sha512": "9ed06617b8b0c2c8f496500b44afea3ff56f69d88350f7f9a42b91422364b81dcf137de97350c23acb509f9fd120b52f585e865225a079a578b267ef40d94fd2",
+      "size": 731535,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/EntrenadoresPokemon-1.2.6.jar"
     },
     {
       "file": "ExplorersCompass-1.21.1-2.6.0-fabric.jar",
