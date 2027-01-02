@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "packVersion": "1.0.126",
+  "packVersion": "1.0.127",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "fabricProfile": {
@@ -630,11 +630,11 @@
       "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/apokelipsis-menu-1.2.5.jar"
     },
     {
-      "file": "apokelipsis-pantallas-1.0.3.jar",
-      "sha1": "82cb48969d168879ed564336e7eacc18201f0fda",
-      "sha512": "ec5095bf869a9d9cbd866e77c53f9a0f579a7c859dfa890126947387fa5b777b7f60983ddb278aedeb59f964c4e92fe14e6e33c5d1c5a50f5bc34c6a8ceda099",
-      "size": 186932,
-      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/apokelipsis-pantallas-1.0.3.jar"
+      "file": "apokelipsis-pantallas-1.0.4.jar",
+      "sha1": "18d89dc228ce88065e1c91cb8a8ce19f5508130e",
+      "sha512": "3a8b77b8c2bd8fc5329c9adfda22097c7400401aae839ab78eeee224186b3811194a341ec08537b27f6a8c6baafd5ec0fb7fe5cb7cb0ae666fa76a6893068aed",
+      "size": 269963,
+      "url": "https://raw.githubusercontent.com/LautaroDaste/apokelipsis-pack/main/mods/apokelipsis-pantallas-1.0.4.jar"
     },
     {
       "file": "apokelipsis-skins-1.1.0.jar",
@@ -1320,11 +1320,11 @@
       "description": "Animaciones del personaje en tercera persona, cámara sobre el hombro, expresiones y gestos.",
       "default": true,
       "requires": [],
-      "file": "punchy-moves-1.1-fabric-1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/mzgtK8pY/versions/bG4ByUN1/punchy-moves-1.1-fabric-1.21.1.jar",
-      "sha1": "ef0beb99eb84ccffb5702b794a926dd6ff7aded8",
-      "sha512": "03e4f977ba5c978ae5294e55723e58061114be4a21bdfc304c1260ca66134c80090f0546b9c766bbd18c9b213034331a9d61461d45d2d1d04a6a74a734da09a5",
-      "size": 1906498
+      "file": "punchy-moves-1.1.2-fabric-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/mzgtK8pY/versions/cZk5TiMb/punchy-moves-1.1.2-fabric-1.21.1.jar",
+      "sha1": "b20816d97acbddb8fc5420e60ae9d62aa3f59cd4",
+      "sha512": "6a5536c585007e822535f25d4cb633cfe25cf69cf72ef5f5f4ca479052ce8e54f47df0e12d31042e50fb3d84da4ac8e173730c7eb69035008f2d6c3a57cb3b50",
+      "size": 1915515
     },
     {
       "id": "tidal",
